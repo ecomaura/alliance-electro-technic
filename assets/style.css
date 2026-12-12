@@ -15,7 +15,7 @@ img,svg{max-width:100%}a{color:inherit;text-decoration:none}h1,h2,h3,p{overflow-
 .btn:hover{transform:translateY(-3px);box-shadow:0 10px 24px rgba(200,16,46,.35);background:#a80d26}.btn .i{transition:transform .3s}.btn:hover .i{transform:translateX(4px)}
 .btn.sm{padding:.55rem 1rem;font-size:.85rem}.btn.ghost{background:transparent;border-color:#fff;color:#fff}.btn.ghost:hover{background:#fff;color:var(--navy);box-shadow:none}
 .cta .btn.ghost,.wab{background:#25d366;border-color:#25d366;color:#fff}
-.hero{background:linear-gradient(90deg,rgba(7,24,47,.94),rgba(7,24,47,.72) 55%,rgba(7,24,47,.35)),url(hero-bg.svg?v=1.1.0) center/cover no-repeat,var(--navy);color:#fff;overflow:hidden;position:relative}
+.hero{background:linear-gradient(90deg,rgba(7,24,47,.94),rgba(7,24,47,.76) 55%,rgba(7,24,47,.48)),url("https://images.pexels.com/photos/38217230/pexels-photo-38217230/free-photo-of-industrial-control-room-with-electrical-panels.jpeg?auto=compress&dpr=1&h=750&w=1260") center/cover no-repeat;color:#fff;overflow:hidden;position:relative}
 .hero::before{content:"";position:absolute;inset:0;background:radial-gradient(600px 300px at 80% 20%,rgba(200,16,46,.25),transparent);animation:glow 8s ease-in-out infinite alternate}
 @keyframes glow{to{transform:translateX(-40px) scale(1.1);opacity:.7}}
 .hg{display:grid;grid-template-columns:minmax(0,640px);align-items:center;min-height:clamp(420px,62vh,600px);padding:4rem 0;position:relative}.ht{min-width:0}
@@ -56,6 +56,10 @@ input,select,textarea{font:inherit;width:100%;padding:.75rem;border:1.5px solid 
 @keyframes pulse{0%{box-shadow:0 0 0 0 rgba(37,211,102,.6)}70%{box-shadow:0 0 0 18px rgba(37,211,102,0)}100%{box-shadow:0 0 0 0 rgba(37,211,102,0)}}
 .rv{opacity:0;transform:translateY(30px);transition:opacity .8s var(--ease) var(--d,0ms),transform .8s var(--ease) var(--d,0ms)}.rv.in{opacity:1;transform:none}
 @media(max-width:960px){.burger{display:block}.nav{position:fixed;inset:72px 0 auto 0;flex-direction:column;align-items:stretch;gap:0;background:#fff;padding:1rem;max-height:0;overflow:hidden;opacity:0;visibility:hidden;transition:.4s var(--ease);box-shadow:0 20px 30px rgba(0,0,0,.12)}.nav.open{max-height:calc(100vh - 72px);opacity:1;visibility:visible;overflow:auto}.nav a:not(.btn){padding:.9rem .5rem;border-bottom:1px solid var(--line)}.navcta{margin-top:1rem}
-.two{grid-template-columns:1fr}.hg{padding:2.5rem 0;min-height:480px}.hero{background:linear-gradient(180deg,rgba(7,24,47,.88),rgba(7,24,47,.8)),url(hero-bg.svg?v=1.1.0) center/cover no-repeat,var(--navy)}.fgrid{grid-template-columns:1fr 1fr}.fgrid>div:first-child{grid-column:1/-1}}
+.two{grid-template-columns:1fr}.hg{padding:2.5rem 0;min-height:480px}.hero{background:linear-gradient(180deg,rgba(7,24,47,.9),rgba(7,24,47,.76)),url("https://images.pexels.com/photos/38217230/pexels-photo-38217230/free-photo-of-industrial-control-room-with-electrical-panels.jpeg?auto=compress&dpr=1&h=750&w=1260") center/cover no-repeat,var(--navy)}.fgrid{grid-template-columns:1fr 1fr}.fgrid>div:first-child{grid-column:1/-1}}
 @media(max-width:520px){.logo img{height:38px}.fgrid{grid-template-columns:1fr}.hb .btn,.ctab .btn{flex:1 1 100%}.ph.map{aspect-ratio:4/3}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
+
+/* Relevant electrical switchgear photography */
+.ph.photo{position:relative;padding:0;border:0;background:#dfe6f0;overflow:hidden}
+.ph.photo>img{position:absolute;inset:0;display:block;width:100%;height:100%;object-fit:cover;object-position:center}
