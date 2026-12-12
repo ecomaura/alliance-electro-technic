@@ -1,5 +1,5 @@
 import re
-V="1.0.0"
+V="1.1.0"
 WA=re.search(r'<path d="([^"]+)"',open('/tmp/wa.svg').read()).group(1)
 def sym(i,p): return f'<symbol id="i-{i}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">{p}</symbol>'
 SPR='<svg width="0" height="0" style="position:absolute" aria-hidden="true">'+''.join([
@@ -48,7 +48,7 @@ CTA=f'<section class="sec cta"><div class="wrap ctaw rv"><div><h2>Need a customi
 pages={}
 slides=[('Reliable Switchgear Solutions for<br>A Safer Tomorrow','Manufacturing high-performance, dependable and customised electrical switchgear for industrial, commercial and utility applications.'),('Engineered for Every<br>Power Distribution Need','From LV to MV, our panels are built to IEC / IS standards and tested for long service life.'),('Design. Build.<br>Commission. Support.','One partner for the complete life-cycle of your electrical switchgear project.')]
 sl=''.join(f'<div class="slide{" on" if i==0 else ""}"><h1>{a}</h1><p>{b}</p></div>' for i,(a,b) in enumerate(slides))
-home=f'''<section class="hero"><div class="wrap hg"><div class="ht">{sl}<div class="hb"><a class="btn" href="products.html">Explore Products {ic("arrow")}</a><a class="btn ghost" href="contact.html">Contact Us</a></div><div class="dots" id="dots"><i class="on"></i><i></i><i></i></div></div><div class="hi">{ph("Hero image: switchgear line-up","tall")}</div></div></section>{strip}
+home=f'''<section class="hero"><div class="wrap hg"><div class="ht">{sl}<div class="hb"><a class="btn" href="products.html">Explore Products {ic("arrow")}</a><a class="btn ghost" href="contact.html">Contact Us</a></div><div class="dots" id="dots"><i class="on"></i><i></i><i></i></div></div></div></section>{strip}
 <section class="sec"><div class="wrap">{head("Our Products","Electrical Switchgear Solutions",'<a class="more" href="products.html">View All Products '+ic("arrow")+'</a>')}{prodgrid()}</div></section>
 <section class="sec alt"><div class="wrap two"><div class="rv">{ph("Factory image")}</div><div class="rv"><p class="eyebrow">About Us</p><h2>A Trusted Partner in Power Distribution</h2><p>Alliance Electro Technic Pvt. Ltd. is a leading manufacturer of electrical switchgear, delivering reliable, safe and efficient power distribution solutions for a wide range of industries.</p><ul class="ticks"><li>{ic("check")}In-house design and manufacturing</li><li>{ic("check")}Rigorous testing and quality control</li><li>{ic("check")}Pan-India delivery and service</li></ul><a class="btn" href="about.html">Know More {ic("arrow")}</a></div></div></section>
 <section class="stats"><div class="wrap sgrid"><div class="rv"><b data-n="25" data-s="+">0</b><span>Years of Experience</span></div><div class="rv"><b data-n="1500" data-s="+">0</b><span>Projects Delivered</span></div><div class="rv"><b data-n="300" data-s="+">0</b><span>Happy Clients</span></div><div class="rv"><b data-n="24" data-s="/7">0</b><span>Support</span></div></div></section>
